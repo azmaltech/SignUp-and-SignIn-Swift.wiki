@@ -2,6 +2,7 @@
 import UIKit
 
 class LogInViewController: UIViewController {
+
     // select TextField and "Clear Buton" tick to "is always visible"
     // select textField and tick to "Secure Text Entry"
      // "RegisterView" is Identifier name of "present Modally" segue. Register Button drag to RegisterPageViewController for segue 
@@ -38,6 +39,7 @@ class LogInViewController: UIViewController {
                 UserDefaults.standard.synchronize()
                 self.dismiss(animated: true, completion: nil)
             } else {
+
                 var myAlert = UIAlertController(title: "Alert", message: "The password that you've entered is incorrect.", preferredStyle: UIAlertControllerStyle.alert)
                 
                 let okAction = UIAlertAction(title: "OK", style: UIAlertActionStyle.default, handler: nil)
