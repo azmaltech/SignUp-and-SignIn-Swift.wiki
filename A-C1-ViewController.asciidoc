@@ -1,4 +1,4 @@
-<a href="http://imgur.com/k55Pvkl"><img src="http://i.imgur.com/k55Pvkl.png" title="source: imgur.com" /></a>
+http://imgur.com/k55Pvkl
 
 import UIKit
 
