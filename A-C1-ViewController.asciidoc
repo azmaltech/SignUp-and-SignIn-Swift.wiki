@@ -2,6 +2,7 @@
 import UIKit
 
 class ViewController: UIViewController {
+
     // ViewController embed in NavigationController at first of all
    // "LoginView" is Identifier name of "present Modally" segue. ViewController drag to LogInViewController for segue  
 
