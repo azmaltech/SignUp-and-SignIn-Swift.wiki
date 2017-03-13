@@ -1,0 +1,39 @@
+
+import UIKit
+
+class ViewController: UIViewController {
+    // ViewController embed in NavigationController at first of all
+   // "LoginView" is Identifier name of "present Modally" segue. ViewController drag to LogInViewController for segue  
+
+    override func viewDidLoad() {
+
+        super.viewDidLoad()
+        // Do any additional setup after loading the view, typically from a nib.
+    }
+
+    override func didReceiveMemoryWarning() {
+
+        super.didReceiveMemoryWarning()
+        // Dispose of any resources that can be recreated.
+    }
+
+    override func viewDidAppear(_ animated: Bool) {
+        
+        let isUserLoggedInbefore = UserDefaults.standard.bool(forKey: "isUserLoggedIn")
+        
+        if !isUserLoggedInbefore {
+
+        self.performSegue(withIdentifier: "LoginView", sender: self)
+    }
+    }
+    
+    
+    @IBAction func logOutButton(_ sender: Any) {
+        
+        UserDefaults.standard.set(false, forKey: "isUserLoggedIn")
+        UserDefaults.standard.synchronize()
+        
+         self.performSegue(withIdentifier: "LoginView", sender: self)
+    }
+    
+}
